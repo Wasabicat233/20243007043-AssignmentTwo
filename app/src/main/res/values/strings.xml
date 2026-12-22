@@ -14,4 +14,8 @@
     <string name="pink">Pink</string>
     <string name="submit">Submit</string>
     <string name="banner_desc">Wack a mole banner image</string>
+    <string name="timer_0">Timer: 0</string>
+    <string name="score_0">Score: 0</string>
+    <string name="timer_format">Timer: %d</string>
+    <string name="score_format">Score: %d</string>
 </resources>

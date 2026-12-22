@@ -9,7 +9,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     tools:context=".MainActivity">
 
-    <!-- Banner Image，weight=8 -->
+    <!-- Display the game banner at the top of the main screen. -->
     <ImageView
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -18,7 +18,7 @@
         android:scaleType="centerInside"
         android:contentDescription="@string/banner_desc"/>
 
-    <!-- Play Game -->
+    <!-- Provide the button for starting a new game. -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -36,7 +36,7 @@
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <!-- Leaderboard -->
+    <!-- Provide the button for viewing the leaderboard. -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
